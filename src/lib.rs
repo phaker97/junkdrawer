@@ -1,3 +1,11 @@
+#![warn(clippy::all, clippy::pedantic, clippy::nursery, clippy::nursery)]
+#![warn(
+    clippy::default_numeric_fallback,
+    clippy::get_unwrap,
+    clippy::if_then_some_else_none
+)]
+#![deny(clippy::perf, clippy::cargo)]
+
 //! A utility crate for rust.
 //!
 //! Like your favorite junkdrawer this includes a lot of useful things.

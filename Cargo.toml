@@ -2,6 +2,11 @@
 name = "junkdrawer"
 version = "0.1.0"
 edition = "2024"
+repository = "https://github.com/phaker97/junkdrawer.git"
+description = "A crate for all kinds of utilities."
+categories = ["rust-patterns", "data-structures"]
+keywords = ["utilities"]
+license = "MIT OR Apache-2.0"
 
 [dependencies]
 const_fn = "0.4.11"
